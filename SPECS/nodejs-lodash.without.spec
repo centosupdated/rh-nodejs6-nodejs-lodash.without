@@ -7,7 +7,7 @@
 
 Name:       %{?scl_prefix}nodejs-%{npm_name}
 Version:        4.4.0
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:    The lodash method `_
 License:    MIT
 URL:        https://lodash.com/
@@ -46,6 +46,9 @@ cp -pfr index.js package.json %{buildroot}%{nodejs_sitelib}/%{npm_name}
 %doc README.md
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 4.4.0-2
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Thu Jan 05 2017 Zuzana Svetlikova <zsvetlik@redhat.com> - 4.4.0-1
 - Updated with script
 
